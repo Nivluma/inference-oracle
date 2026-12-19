@@ -1,0 +1,254 @@
+{
+ "probe_libm": {
+  "prefill": {
+   "attn_changed": 0,
+   "hidden_changed": 0,
+   "selection_differs": 0,
+   "routes_differ": 0,
+   "carry_max_abs": 0.0
+  },
+  "ar": {
+   "attn_changed": 0,
+   "hidden_changed": 0,
+   "selection_differs": 0,
+   "routes_differ": 0,
+   "carry_max_abs": 0.0
+  },
+  "free_kl_max": 0.0,
+  "detected": false
+ },
+ "bug_ring_order": {
+  "prefill": {
+   "attn_changed": 0,
+   "hidden_changed": 0,
+   "selection_differs": 0,
+   "routes_differ": 0,
+   "carry_max_abs": 0.0
+  },
+  "ar": {
+   "attn_changed": 7676,
+   "hidden_changed": 21448,
+   "selection_differs": 0,
+   "routes_differ": 5,
+   "carry_max_abs": 0.0018179714679718018
+  },
+  "free_kl_max": 0.42743078558302083,
+  "detected": true
+ },
+ "bug_index_pos": {
+  "prefill": {
+   "attn_changed": 0,
+   "hidden_changed": 0,
+   "selection_differs": 0,
+   "routes_differ": 0,
+   "carry_max_abs": 0.0
+  },
+  "ar": {
+   "attn_changed": 0,
+   "hidden_changed": 0,
+   "selection_differs": 0,
+   "routes_differ": 0,
+   "carry_max_abs": 0.0
+  },
+  "free_kl_max": 0.0,
+  "detected": false
+ },
+ "bug_latent_pos": {
+  "prefill": {
+   "attn_changed": 12360,
+   "hidden_changed": 45271,
+   "selection_differs": 0,
+   "routes_differ": 14,
+   "carry_max_abs": 0.007090777158737183
+  },
+  "ar": {
+   "attn_changed": 4513,
+   "hidden_changed": 16566,
+   "selection_differs": 0,
+   "routes_differ": 11,
+   "carry_max_abs": 0.00999942421913147
+  },
+  "free_kl_max": 0.5275790178303954,
+  "detected": true
+ },
+ "bug_window_yarn": {
+  "prefill": {
+   "attn_changed": 1374,
+   "hidden_changed": 5514,
+   "selection_differs": 0,
+   "routes_differ": 8,
+   "carry_max_abs": 0.014679238200187683
+  },
+  "ar": {
+   "attn_changed": 505,
+   "hidden_changed": 2016,
+   "selection_differs": 0,
+   "routes_differ": 6,
+   "carry_max_abs": 0.029809340834617615
+  },
+  "free_kl_max": 0.7137149434109036,
+  "detected": true
+ },
+ "bug_weight_bf16": {
+  "prefill": {
+   "attn_changed": 26204,
+   "hidden_changed": 77818,
+   "selection_differs": 0,
+   "routes_differ": 10,
+   "carry_max_abs": 0.003985494375228882
+  },
+  "ar": {
+   "attn_changed": 9164,
+   "hidden_changed": 27287,
+   "selection_differs": 0,
+   "routes_differ": 3,
+   "carry_max_abs": 0.003865063190460205
+  },
+  "free_kl_max": 0.38572444217350266,
+  "detected": true
+ },
+ "bug_score_bf16": {
+  "prefill": {
+   "attn_changed": 0,
+   "hidden_changed": 0,
+   "selection_differs": 0,
+   "routes_differ": 0,
+   "carry_max_abs": 0.0
+  },
+  "ar": {
+   "attn_changed": 0,
+   "hidden_changed": 0,
+   "selection_differs": 0,
+   "routes_differ": 0,
+   "carry_max_abs": 0.0
+  },
+  "free_kl_max": 0.0,
+  "detected": false
+ },
+ "bug_sim_bf16": {
+  "prefill": {
+   "attn_changed": 0,
+   "hidden_changed": 0,
+   "selection_differs": 0,
+   "routes_differ": 0,
+   "carry_max_abs": 0.0
+  },
+  "ar": {
+   "attn_changed": 0,
+   "hidden_changed": 0,
+   "selection_differs": 0,
+   "routes_differ": 0,
+   "carry_max_abs": 0.0
+  },
+  "free_kl_max": 0.0,
+  "detected": false
+ },
+ "bug_kv_group": {
+  "prefill": {
+   "attn_changed": 27523,
+   "hidden_changed": 99414,
+   "selection_differs": 0,
+   "routes_differ": 48,
+   "carry_max_abs": 0.012726306915283203
+  },
+  "ar": {
+   "attn_changed": 9556,
+   "hidden_changed": 34436,
+   "selection_differs": 0,
+   "routes_differ": 19,
+   "carry_max_abs": 0.006166309118270874
+  },
+  "free_kl_max": 0.47641452935888773,
+  "detected": true
+ },
+ "bug_topk_511": {
+  "prefill": {
+   "attn_changed": 0,
+   "hidden_changed": 0,
+   "selection_differs": 0,
+   "routes_differ": 0,
+   "carry_max_abs": 0.0
+  },
+  "ar": {
+   "attn_changed": 0,
+   "hidden_changed": 0,
+   "selection_differs": 0,
+   "routes_differ": 0,
+   "carry_max_abs": 0.0
+  },
+  "free_kl_max": 0.0,
+  "detected": false
+ },
+ "bug_prefill_width": {
+  "prefill": {
+   "attn_changed": 22073,
+   "hidden_changed": 61592,
+   "selection_differs": 0,
+   "routes_differ": 10,
+   "carry_max_abs": 0.001177281141281128
+  },
+  "ar": {
+   "attn_changed": 0,
+   "hidden_changed": 0,
+   "selection_differs": 0,
+   "routes_differ": 0,
+   "carry_max_abs": 0.0
+  },
+  "free_kl_max": 0.2450756659105042,
+  "detected": true
+ },
+ "bug_carry": {
+  "prefill": {
+   "attn_changed": 0,
+   "hidden_changed": 0,
+   "selection_differs": 0,
+   "routes_differ": 0,
+   "carry_max_abs": 0.0
+  },
+  "ar": {
+   "attn_changed": 0,
+   "hidden_changed": 0,
+   "selection_differs": 0,
+   "routes_differ": 0,
+   "carry_max_abs": 0.0
+  },
+  "free_kl_max": 0.31181650570167263,
+  "detected": true
+ },
+ "bug_swiglu_clamp": {
+  "prefill": {
+   "attn_changed": 0,
+   "hidden_changed": 226,
+   "selection_differs": 0,
+   "routes_differ": 0,
+   "carry_max_abs": 0.0
+  },
+  "ar": {
+   "attn_changed": 0,
+   "hidden_changed": 98,
+   "selection_differs": 0,
+   "routes_differ": 0,
+   "carry_max_abs": 0.0
+  },
+  "free_kl_max": 0.30822235288494554,
+  "detected": true
+ },
+ "bug_engram_sqrt": {
+  "prefill": {
+   "attn_changed": 4868,
+   "hidden_changed": 17312,
+   "selection_differs": 0,
+   "routes_differ": 8,
+   "carry_max_abs": 0.012546330690383911
+  },
+  "ar": {
+   "attn_changed": 1728,
+   "hidden_changed": 6234,
+   "selection_differs": 0,
+   "routes_differ": 3,
+   "carry_max_abs": 0.009566038846969604
+  },
+  "free_kl_max": 0.4278229811288623,
+  "detected": true
+ }
+}

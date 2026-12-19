@@ -1,0 +1,92 @@
+{
+ "probe_libm": {
+  "prefill": {
+   "attn_changed": 0,
+   "hidden_changed": 0,
+   "selection_differs": 0,
+   "routes_differ": 0,
+   "carry_max_abs": 0.0
+  },
+  "ar": {
+   "attn_changed": 0,
+   "hidden_changed": 0,
+   "selection_differs": 0,
+   "routes_differ": 0,
+   "carry_max_abs": 0.0
+  },
+  "free_kl_max": null,
+  "detected": false
+ },
+ "bug_index_pos": {
+  "prefill": {
+   "attn_changed": 0,
+   "hidden_changed": 0,
+   "selection_differs": 0,
+   "routes_differ": 0,
+   "carry_max_abs": 0.0
+  },
+  "ar": {
+   "attn_changed": 21760,
+   "hidden_changed": 74767,
+   "selection_differs": 354,
+   "routes_differ": 14,
+   "carry_max_abs": 0.00733378529548645
+  },
+  "free_kl_max": null,
+  "detected": true
+ },
+ "bug_score_bf16": {
+  "prefill": {
+   "attn_changed": 198009,
+   "hidden_changed": 581634,
+   "selection_differs": 3248,
+   "routes_differ": 121,
+   "carry_max_abs": 0.003761589527130127
+  },
+  "ar": {
+   "attn_changed": 29182,
+   "hidden_changed": 85447,
+   "selection_differs": 478,
+   "routes_differ": 11,
+   "carry_max_abs": 0.00390779972076416
+  },
+  "free_kl_max": null,
+  "detected": true
+ },
+ "bug_sim_bf16": {
+  "prefill": {
+   "attn_changed": 167366,
+   "hidden_changed": 485508,
+   "selection_differs": 2752,
+   "routes_differ": 89,
+   "carry_max_abs": 0.005454659461975098
+  },
+  "ar": {
+   "attn_changed": 26440,
+   "hidden_changed": 77312,
+   "selection_differs": 434,
+   "routes_differ": 7,
+   "carry_max_abs": 0.0029899775981903076
+  },
+  "free_kl_max": null,
+  "detected": true
+ },
+ "bug_topk_511": {
+  "prefill": {
+   "attn_changed": 586800,
+   "hidden_changed": 1631365,
+   "selection_differs": 9780,
+   "routes_differ": 296,
+   "carry_max_abs": 0.0050206780433654785
+  },
+  "ar": {
+   "attn_changed": 84937,
+   "hidden_changed": 250815,
+   "selection_differs": 1410,
+   "routes_differ": 39,
+   "carry_max_abs": 0.004865378141403198
+  },
+  "free_kl_max": null,
+  "detected": true
+ }
+}

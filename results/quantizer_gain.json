@@ -1,0 +1,30 @@
+{
+ "fp8, random element": {
+  "blocks_changed": 0.06075,
+  "blocks_with_several_changed": 0.0,
+  "median_gain_when_changed": 16.0,
+  "max_relative_change": 0.058014314621686935,
+  "rms_gain": 3.9211690425872803
+ },
+ "fp8, block maximum": {
+  "blocks_changed": 0.06085,
+  "blocks_with_several_changed": 0.0,
+  "median_gain_when_changed": 16.0,
+  "max_relative_change": 0.07885028421878815,
+  "rms_gain": 3.932230234146118
+ },
+ "fp4, random element": {
+  "blocks_changed": 0.011,
+  "blocks_with_several_changed": 0.0002,
+  "median_gain_when_changed": 64.0,
+  "max_relative_change": 0.18849222362041473,
+  "rms_gain": 7.675450325012207
+ },
+ "fp4, block maximum": {
+  "blocks_changed": 0.022,
+  "blocks_with_several_changed": 0.008,
+  "median_gain_when_changed": 64.0,
+  "max_relative_change": 0.22920995950698853,
+  "rms_gain": 8.41341781616211
+ }
+}

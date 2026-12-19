@@ -1,0 +1,30 @@
+Tue Dec 15 05:59:03 UTC 2026
+d7e2b66278d871d14b7033a66928089bee8613d45a538339ec1cfb1e42976adb  scripts/force_roll.cpp
+6899c07e03f1153f62a343f4a0341ee6867a5f56b53539e97a87ee56bdda5ca2  scripts/rolling.py
+2a4cafc8de9f2972ed9927984b39285452f37d55c0054d51a7b29681ca135529  scripts/torch_check.py
+d99d0583a5a370a696c2226d2de59487033edcf10b62b1c31a6330d8a5d7e2be  scripts/logit_metrics.py
+e02622d62b6155f32fecf200fe5d482c7d20278e715e28ebfff8fdd2f39ff7f5  experiments/chat-copy.json
+ad2ca9ba87fff6e6760fc9d6bfb70d69327349bce9f7682e695ea570b71a961f  experiments/diagnostic-src/admission.hpp
+c5de4c2d21374ba88c2e4c16495edbe1cae3157e624d921c87052d8805527b5a  experiments/diagnostic-src/attention.hpp
+62eeae98a3c6dd9cdc3a08b50a7a5c7f30d679970a1a08f571c3119ec319f803  experiments/diagnostic-src/cache.hpp
+1d0c69307931d88a8344123cdbe5fde50314edfd60e7bee416e0b0b0ab712307  experiments/diagnostic-src/checkpoint.hpp
+c4536daf93ed41aaa5fceaacb3c53679f47f53c679dc649f34ed070a601b4577  experiments/diagnostic-src/expert_bank.hpp
+04eba891c4f16bd7ea210e718a777c1f459c9c624c54f9482aeea1cd068ea849  experiments/diagnostic-src/linear.hpp
+a162485b4a94c267c5e6035128f28cfd2a6d28b8f2d5a2a0df17001b323dbf5e  experiments/diagnostic-src/model.hpp
+6be75f0906a855fce135fa1e6946b58e6ffca6d5f6e3e6a079140758de73e6f1  experiments/diagnostic-src/numerics.hpp
+09b2bb07a21856b5e2c0ff37dcdc585296a7aa1e21f7cd2d02fbbded6efc3482  experiments/diagnostic-src/peer.hpp
+1ba7c8e009289253feeda24ec57624fbaca5b7da8697ef1c6ee8557189a52bc4  experiments/diagnostic-src/inspect.cpp
+b87909c3815570934a2d778114b31499d9420fd4c6651061b1246d4071370609  experiments/diagnostic-src/run.cpp
+77ba07ed1c0a32b3f5dd6282f35ca88fcf8bad5aa2beb27892226e8041c8e6a0  experiments/diagnostic-src/layout.inc
+roll_case copy prompt [0, 128803, 19905, 418, 9045, 28, 31376, 80901, 223, 1942, 128804, 128822] gold [39072, 80901, 223, 1942]
+decision 0 gold 39072 argmax 39072 39072 nll 1.9247455442323783e-07 2.827500944433306e-07 kl 2.609125899246118e-08
+batch_to_steps 0 teacher_KL 5.504178599629307e-10 metal_KL 0.0 teacher_equal False metal_equal True
+decision 1 gold 80901 argmax 80901 80901 nll 6.892972169272335e-09 1.202120107337424e-08 kl 1.8082106989548686e-09
+batch_to_steps 1 teacher_KL 6.033900947306167e-10 metal_KL 1.266401136001904e-10 teacher_equal False metal_equal False
+decision 2 gold 223 argmax 223 223 nll 6.498978455152476e-08 5.4336305755178066e-08 kl 3.0100556369051557e-09
+batch_to_steps 2 teacher_KL 2.784942840718172e-09 metal_KL 6.518746607427068e-09 teacher_equal False metal_equal False
+decision 3 gold 1942 argmax 1942 1942 nll 4.621224562820105e-08 3.0090595118075554e-08 kl 6.246208007645331e-09
+batch_to_steps 3 teacher_KL 4.959869079487981e-09 metal_KL 1.6384306479509424e-09 teacher_equal False metal_equal False
+decision 4 gold 1 argmax 1 1 nll 3.790026729711841e-09 4.5606172068089586e-09 kl 5.319412182195816e-10
+batch_to_steps 4 teacher_KL 4.5377494467111286e-10 metal_KL 4.0644836861811616e-10 teacher_equal False metal_equal False
+guard exit=0 sampled_peak_KiB=240 swap_start_MiB=472.88 end_MiB=472.88 node=1 peak_sampled_MiB=472.88 thermal_peak=0

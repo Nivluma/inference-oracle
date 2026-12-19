@@ -1,0 +1,182 @@
+{
+ "build": "fix_all",
+ "commit": "98277090652b931bf9580f9f5c0b49dad8db7889",
+ "runs": {
+  "16380": {
+   "positions": [
+    16380,
+    16393
+   ],
+   "layers": {
+    "20": {
+     "output_changed": 0,
+     "values": 896,
+     "selections_differ": 0,
+     "selected": 512
+    },
+    "21": {
+     "output_changed": 0,
+     "values": 896,
+     "selections_differ": 0,
+     "selected": 512
+    },
+    "24": {
+     "output_changed": 0,
+     "values": 896,
+     "selections_differ": 0,
+     "selected": 512
+    },
+    "25": {
+     "output_changed": 0,
+     "values": 896,
+     "selections_differ": 0,
+     "selected": 512
+    }
+   },
+   "blocks": {
+    "total": [
+     2048,
+     2050
+    ],
+    "dropped": [
+     0,
+     0,
+     0,
+     0,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     2,
+     2
+    ],
+    "differ": 0
+   },
+   "tie_order": {
+    "selections_changed": {
+     "20": 14,
+     "21": 14,
+     "24": 12,
+     "25": 12
+    },
+    "entries_changed_max": 13,
+    "blocks_changed": 1,
+    "steps": 14
+   }
+  },
+  "20000": {
+   "positions": [
+    20000,
+    20003
+   ],
+   "layers": {
+    "20": {
+     "output_changed": 0,
+     "values": 256,
+     "selections_differ": 0,
+     "selected": 512
+    },
+    "21": {
+     "output_changed": 0,
+     "values": 256,
+     "selections_differ": 0,
+     "selected": 512
+    },
+    "24": {
+     "output_changed": 0,
+     "values": 256,
+     "selections_differ": 0,
+     "selected": 512
+    },
+    "25": {
+     "output_changed": 0,
+     "values": 256,
+     "selections_differ": 0,
+     "selected": 512
+    }
+   },
+   "blocks": {
+    "total": [
+     2501,
+     2501
+    ],
+    "dropped": [
+     453,
+     453,
+     453,
+     453
+    ],
+    "differ": 0
+   },
+   "tie_order": {
+    "selections_changed": {
+     "20": 3,
+     "21": 3,
+     "24": 4,
+     "25": 4
+    },
+    "entries_changed_max": 6,
+    "blocks_changed": 4,
+    "steps": 4
+   }
+  },
+  "32700": {
+   "positions": [
+    32700,
+    32701
+   ],
+   "layers": {
+    "20": {
+     "output_changed": 0,
+     "values": 128,
+     "selections_differ": 0,
+     "selected": 512
+    },
+    "21": {
+     "output_changed": 0,
+     "values": 128,
+     "selections_differ": 0,
+     "selected": 512
+    },
+    "24": {
+     "output_changed": 0,
+     "values": 128,
+     "selections_differ": 0,
+     "selected": 512
+    },
+    "25": {
+     "output_changed": 0,
+     "values": 128,
+     "selections_differ": 0,
+     "selected": 512
+    }
+   },
+   "blocks": {
+    "total": [
+     4088,
+     4088
+    ],
+    "dropped": [
+     2040,
+     2040
+    ],
+    "differ": 0
+   },
+   "tie_order": {
+    "selections_changed": {
+     "20": 2,
+     "21": 2,
+     "24": 2,
+     "25": 2
+    },
+    "entries_changed_max": 11,
+    "blocks_changed": 1,
+    "steps": 2
+   }
+  }
+ }
+}

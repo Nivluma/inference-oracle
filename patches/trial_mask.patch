@@ -1,0 +1,41 @@
+--- a/experiments/precision/repack.hpp
++++ b/experiments/precision/repack.hpp
+@@ -26,6 +26,26 @@
+     throw std::runtime_error("unknown precision trial");
+ }
+ inline Mode active(){static const Mode mode=setting(std::getenv("TRIAL_BITS"));return mode;}
++// Optional TRIAL_MASK (16 bits) for the sensitivity design: bit g selects W1 and W3 of layer
++// group g, bit 8+g selects W2. Unset keeps the original behavior. Requires TRIAL_BITS=2 or 3.
++inline long group_mask(){
++    static const long mask=[]{
++        const char *v=std::getenv("TRIAL_MASK");
++        if(!v)return -1L;
++        char *end=nullptr;
++        long m=std::strtol(v,&end,0);
++        if(end==v || *end || m<0 || m>0xffff)throw std::runtime_error("bad TRIAL_MASK");
++        return m;
++    }();
++    return mask;
++}
++inline int group_bit(int layer,bool w2){
++    constexpr int end[8]={4,10,16,20,26,32,36,40};
++    if(layer<0 || layer>=40)throw std::runtime_error("layer");
++    int g=0;
++    while(layer>=end[g])++g;
++    return g+(w2?8:0);
++}
+ // Magnitudes in half units. Sign is stored independently, including -0.
+ constexpr int level[8]={0,1,2,3,4,6,8,12};
+ template<int Bits>
+@@ -110,6 +130,11 @@
+     if(key.size()<10 || key.compare(key.size()-7,7,".weight")!=0)return;
+     auto start=std::chrono::steady_clock::now();
+     count.eligible+=bytes.size()/16;
++    if(long mask=group_mask();mask>=0){
++        if(mode==Mode::Mixed)throw std::runtime_error("TRIAL_MASK with mixed");
++        int layer=std::stoi(key.substr(7,pos-7));
++        if(!((mask>>group_bit(layer,key.find(".w2.weight")!=std::string::npos))&1))return;
++    }
+     if(mode==Mode::Mixed){
+         int layer=std::stoi(key.substr(7,pos-7));
+         if(layer<4 || layer>=36 || key.find(".w2.weight")!=std::string::npos)return;

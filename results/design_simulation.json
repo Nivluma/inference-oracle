@@ -1,0 +1,9 @@
+{
+ "row_sd": 1.650808851330251,
+ "prompts": 12,
+ "tokens": 32,
+ "runs": 40,
+ "rmse": 0.03722824930850468,
+ "interval_coverage": 0.9,
+ "noise_only_rmse_one_at_a_time": 0.051470819728991916
+}

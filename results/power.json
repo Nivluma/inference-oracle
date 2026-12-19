@@ -1,0 +1,46 @@
+{
+ "teacher": {
+  "nll_sd": 0.22364812409006318,
+  "tokens": {
+   "delta=0.02 design=1": 1071,
+   "delta=0.02 design=3": 3213,
+   "delta=0.01 design=1": 4284,
+   "delta=0.01 design=3": 12851,
+   "delta=0.005 design=1": 17135,
+   "delta=0.005 design=3": 51403
+  }
+ },
+ "mixed": {
+  "nll_sd": 0.06425617899172,
+  "tokens": {
+   "delta=0.02 design=1": 89,
+   "delta=0.02 design=3": 266,
+   "delta=0.01 design=1": 354,
+   "delta=0.01 design=3": 1061,
+   "delta=0.005 design=1": 1415,
+   "delta=0.005 design=3": 4244
+  }
+ },
+ "3": {
+  "nll_sd": 0.2357028849726284,
+  "tokens": {
+   "delta=0.02 design=1": 1190,
+   "delta=0.02 design=3": 3569,
+   "delta=0.01 design=1": 4758,
+   "delta=0.01 design=3": 14274,
+   "delta=0.005 design=1": 19031,
+   "delta=0.005 design=3": 57093
+  }
+ },
+ "2": {
+  "nll_sd": 0.2835219327619638,
+  "tokens": {
+   "delta=0.02 design=1": 1722,
+   "delta=0.02 design=3": 5164,
+   "delta=0.01 design=1": 6885,
+   "delta=0.01 design=3": 20653,
+   "delta=0.005 design=1": 27537,
+   "delta=0.005 design=3": 82609
+  }
+ }
+}

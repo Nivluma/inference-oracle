@@ -1,0 +1,76 @@
+{
+ "normal": {
+  "native vs official": {
+   "norm_changed": 0,
+   "norm_values": 327680,
+   "mix_max_rel": 6.546126201101288e-07,
+   "engram_changed": 0,
+   "engram_values": 1310720
+  },
+  "native with Sinkhorn and Engram edits vs official": {
+   "norm_changed": 0,
+   "norm_values": 327680,
+   "mix_max_rel": 0.0,
+   "engram_changed": 0,
+   "engram_values": 1310720
+  },
+  "official serial order vs official": {
+   "norm_changed": 169,
+   "norm_values": 327680,
+   "mix_max_rel": 0.00010581620881566778,
+   "engram_changed": 345,
+   "engram_values": 1310720
+  },
+  "official tree order vs official": {
+   "norm_changed": 1,
+   "norm_values": 327680,
+   "mix_max_rel": 7.591962003061781e-06,
+   "engram_changed": 74,
+   "engram_values": 1310720
+  },
+  "official f64 order vs official": {
+   "norm_changed": 0,
+   "norm_values": 327680,
+   "mix_max_rel": 9.621331855669268e-07,
+   "engram_changed": 69,
+   "engram_values": 1310720
+  }
+ },
+ "outliers": {
+  "native vs official": {
+   "norm_changed": 0,
+   "norm_values": 327680,
+   "mix_max_rel": 1.4169966107147047e-06,
+   "engram_changed": 0,
+   "engram_values": 1310720
+  },
+  "native with Sinkhorn and Engram edits vs official": {
+   "norm_changed": 0,
+   "norm_values": 327680,
+   "mix_max_rel": 0.0,
+   "engram_changed": 0,
+   "engram_values": 1310720
+  },
+  "official serial order vs official": {
+   "norm_changed": 127,
+   "norm_values": 327680,
+   "mix_max_rel": 0.00010169312736252323,
+   "engram_changed": 90,
+   "engram_values": 1310720
+  },
+  "official tree order vs official": {
+   "norm_changed": 1,
+   "norm_values": 327680,
+   "mix_max_rel": 6.6771322053682525e-06,
+   "engram_changed": 105,
+   "engram_values": 1310720
+  },
+  "official f64 order vs official": {
+   "norm_changed": 0,
+   "norm_values": 327680,
+   "mix_max_rel": 9.850838296188158e-07,
+   "engram_changed": 100,
+   "engram_values": 1310720
+  }
+ }
+}

@@ -1,0 +1,596 @@
+{
+ "budget": "read",
+ "calibrated": false,
+ "formats": {
+  "native": [
+   17,
+   0.0
+  ],
+  "3bit": [
+   14,
+   0.02292196
+  ],
+  "2bit": [
+   10,
+   0.09223369000000002
+  ]
+ },
+ "fit": [
+  "extended-v6-2560.log",
+  "prose-v6-confirm.log",
+  "needle-v6-512-control.log"
+ ],
+ "held_out": {
+  "new_domains": [
+   "roll-metal-math.log",
+   "roll-metal-code.log",
+   "roll-metal-json.log",
+   "roll-metal-copy.log"
+  ],
+  "same_domain": [
+   "needle-v6-1024-10.log",
+   "needle-v5-129-50.log"
+  ]
+ },
+ "coverage": {
+  "experts": 15360,
+  "seen_in_fit": 9065,
+  "new_domains_traffic_to_unseen_experts": 0.0996,
+  "same_domain_traffic_to_unseen_experts": 0.0091,
+  "new_domains_decode_traffic_to_unseen_experts": 0.1454
+ },
+ "shrinkage": {
+  "chosen": 0.1,
+  "scores": {
+   "0.0": 0.33361224871740874,
+   "0.02": 0.0881931096781504,
+   "0.05": 0.08292581465096442,
+   "0.1": 0.08237517968623657,
+   "0.2": 0.08453958732040905,
+   "0.4": 0.08715415810314286,
+   "0.7": 0.09826728403333308
+  }
+ },
+ "cache_gb": 64,
+ "plans": [
+  {
+   "plan": "uniform native",
+   "share": {
+    "native": 1.0,
+    "3bit": 0.0,
+    "2bit": 0.0
+   },
+   "fit": {
+    "damage": 0.0,
+    "read_gb_per_token": 4.5121535999999995,
+    "stored_gb": 288.7778304
+   },
+   "held_out": {
+    "new_domains": {
+     "damage": 0.0,
+     "read_gb_per_token": 4.5121535999999995,
+     "stored_gb": 288.7778304,
+     "miss_gb_per_token": 1.733370938181818
+    },
+    "same_domain": {
+     "damage": 0.0,
+     "read_gb_per_token": 4.5121535999999995,
+     "stored_gb": 288.7778304,
+     "miss_gb_per_token": 0.8969150002164945
+    },
+    "new_domains_decode": {
+     "damage": 0.0,
+     "read_gb_per_token": 4.5121535999999995,
+     "stored_gb": 288.7778304,
+     "miss_gb_per_token": 1.98934272
+    }
+   }
+  },
+  {
+   "plan": "uniform 3bit",
+   "share": {
+    "native": 0.0,
+    "3bit": 1.0,
+    "2bit": 0.0
+   },
+   "fit": {
+    "damage": 0.43588253142889005,
+    "read_gb_per_token": 3.7158911999999997,
+    "stored_gb": 237.81703680000004
+   },
+   "held_out": {
+    "new_domains": {
+     "damage": 0.5058493816089303,
+     "read_gb_per_token": 3.7158911999999997,
+     "stored_gb": 237.81703680000004,
+     "miss_gb_per_token": 1.1825709381818181
+    },
+    "same_domain": {
+     "damage": 0.4057349119258338,
+     "read_gb_per_token": 3.7158911999999997,
+     "stored_gb": 237.81703680000004,
+     "miss_gb_per_token": 0.5660909031988531
+    },
+    "new_domains_decode": {
+     "damage": 0.4312169644375375,
+     "read_gb_per_token": 3.7158911999999997,
+     "stored_gb": 237.81703680000004,
+     "miss_gb_per_token": 1.395007488
+    }
+   }
+  },
+  {
+   "plan": "uniform 2bit",
+   "share": {
+    "native": 0.0,
+    "3bit": 0.0,
+    "2bit": 1.0
+   },
+   "fit": {
+    "damage": 1.7539099745496243,
+    "read_gb_per_token": 2.6542079999999997,
+    "stored_gb": 169.869312
+   },
+   "held_out": {
+    "new_domains": {
+     "damage": 2.035443524463431,
+     "read_gb_per_token": 2.6542079999999997,
+     "stored_gb": 169.869312,
+     "miss_gb_per_token": 0.5671767272727273
+    },
+    "same_domain": {
+     "damage": 1.6326015789550574,
+     "read_gb_per_token": 2.6542079999999997,
+     "stored_gb": 169.869312,
+     "miss_gb_per_token": 0.21362542942570434
+    },
+    "new_domains_decode": {
+     "damage": 1.7351366035309748,
+     "read_gb_per_token": 2.6542079999999997,
+     "stored_gb": 169.869312,
+     "miss_gb_per_token": 0.77220864
+    }
+   }
+  },
+  {
+   "plan": "layers 4-35 3bit",
+   "share": {
+    "native": 0.2,
+    "3bit": 0.8,
+    "2bit": 0.0
+   },
+   "fit": {
+    "damage": 0.3426108620893815,
+    "read_gb_per_token": 3.87514368,
+    "stored_gb": 248.00919552000002
+   },
+   "held_out": {
+    "new_domains": {
+     "damage": 0.39289998017761735,
+     "read_gb_per_token": 3.87514368,
+     "stored_gb": 248.00919552000002,
+     "miss_gb_per_token": 1.2979620654545454
+    },
+    "same_domain": {
+     "damage": 0.3193280507236128,
+     "read_gb_per_token": 3.87514368,
+     "stored_gb": 248.00919552000002,
+     "miss_gb_per_token": 0.6378365127761036
+    },
+    "new_domains_decode": {
+     "damage": 0.3489258737842459,
+     "read_gb_per_token": 3.87514368,
+     "stored_gb": 248.00919552000002,
+     "miss_gb_per_token": 1.513147392
+    }
+   }
+  },
+  {
+   "plan": "allocated 4.0 bpw",
+   "share": {
+    "native": 0.7682,
+    "3bit": 0.2177,
+    "2bit": 0.0141
+   },
+   "fit": {
+    "damage": 0.06711387377600175,
+    "read_gb_per_token": 4.246727631260568,
+    "stored_gb": 276.00334848
+   },
+   "held_out": {
+    "new_domains": {
+     "damage": 0.0836861904500814,
+     "read_gb_per_token": 4.218723490909091,
+     "stored_gb": 276.00334848,
+     "miss_gb_per_token": 1.4943131345454546
+    },
+    "same_domain": {
+     "damage": 0.0673919032945432,
+     "read_gb_per_token": 4.285215874138264,
+     "stored_gb": 276.00334848,
+     "miss_gb_per_token": 0.7511282391504052
+    },
+    "new_domains_decode": {
+     "damage": 0.09879805726333021,
+     "read_gb_per_token": 4.2694871039999995,
+     "stored_gb": 276.00334848,
+     "miss_gb_per_token": 1.7678269440000003
+    }
+   }
+  },
+  {
+   "plan": "random    4.0 bpw",
+   "share": {
+    "native": 0.7682,
+    "3bit": 0.2177,
+    "2bit": 0.0141
+   },
+   "fit": {
+    "damage": 0.11542806736831844,
+    "read_gb_per_token": 4.316055097003771,
+    "stored_gb": 276.00334848000006
+   },
+   "held_out": {
+    "new_domains": {
+     "damage": 0.12650967301671515,
+     "read_gb_per_token": 4.311881541818182,
+     "stored_gb": 276.00334848000006,
+     "miss_gb_per_token": 1.5677829818181817
+    },
+    "same_domain": {
+     "damage": 0.10377536264981455,
+     "read_gb_per_token": 4.318660955454785,
+     "stored_gb": 276.00334848000006,
+     "miss_gb_per_token": 0.8063796501682221
+    },
+    "new_domains_decode": {
+     "damage": 0.12318503594558479,
+     "read_gb_per_token": 4.3289856,
+     "stored_gb": 276.00334848000006,
+     "miss_gb_per_token": 1.831251456
+    }
+   }
+  },
+  {
+   "plan": "frequency 4.0 bpw",
+   "share": {
+    "native": 0.7937,
+    "3bit": 0.2062,
+    "2bit": 0.0
+   },
+   "fit": {
+    "damage": 0.1489287106698412,
+    "read_gb_per_token": 4.240515428569884,
+    "stored_gb": 278.2671667200001
+   },
+   "held_out": {
+    "new_domains": {
+     "damage": 0.1830388896354774,
+     "read_gb_per_token": 4.251497367272727,
+     "stored_gb": 278.2671667200001,
+     "miss_gb_per_token": 1.5400187345454546
+    },
+    "same_domain": {
+     "damage": 0.13364937682669142,
+     "read_gb_per_token": 4.266976270709458,
+     "stored_gb": 278.2671667200001,
+     "miss_gb_per_token": 0.7847071925666305
+    },
+    "new_domains_decode": {
+     "damage": 0.1368074386769025,
+     "read_gb_per_token": 4.283062272,
+     "stored_gb": 278.2671667200001,
+     "miss_gb_per_token": 1.810086912
+    }
+   }
+  },
+  {
+   "plan": "allocated 3.85 bpw",
+   "share": {
+    "native": 0.6398,
+    "3bit": 0.3236,
+    "2bit": 0.0365
+   },
+   "fit": {
+    "damage": 0.12795869920974123,
+    "read_gb_per_token": 4.087328367709091,
+    "stored_gb": 267.9422976000001
+   },
+   "held_out": {
+    "new_domains": {
+     "damage": 0.15695892733941985,
+     "read_gb_per_token": 4.056578967272727,
+     "stored_gb": 267.9422976000001,
+     "miss_gb_per_token": 1.379083810909091
+    },
+    "same_domain": {
+     "damage": 0.13737619086701558,
+     "read_gb_per_token": 4.107270552299815,
+     "stored_gb": 267.9422976000001,
+     "miss_gb_per_token": 0.6749755435499253
+    },
+    "new_domains_decode": {
+     "damage": 0.1737371054433436,
+     "read_gb_per_token": 4.120298496,
+     "stored_gb": 267.9422976000001,
+     "miss_gb_per_token": 1.647032832
+    }
+   }
+  },
+  {
+   "plan": "random    3.85 bpw",
+   "share": {
+    "native": 0.6398,
+    "3bit": 0.3236,
+    "2bit": 0.0365
+   },
+   "fit": {
+    "damage": 0.19570934767925835,
+    "read_gb_per_token": 4.193385232989812,
+    "stored_gb": 267.9422976000001
+   },
+   "held_out": {
+    "new_domains": {
+     "damage": 0.2183600767364084,
+     "read_gb_per_token": 4.2039648,
+     "stored_gb": 267.9422976000001,
+     "miss_gb_per_token": 1.4939832436363636
+    },
+    "same_domain": {
+     "damage": 0.19660935100324312,
+     "read_gb_per_token": 4.17980096840701,
+     "stored_gb": 267.9422976000001,
+     "miss_gb_per_token": 0.7473101685263743
+    },
+    "new_domains_decode": {
+     "damage": 0.16224424168584117,
+     "read_gb_per_token": 4.213430784,
+     "stored_gb": 267.9422976000001,
+     "miss_gb_per_token": 1.733985792
+    }
+   }
+  },
+  {
+   "plan": "frequency 3.85 bpw",
+   "share": {
+    "native": 0.2399,
+    "3bit": 0.7601,
+    "2bit": 0.0
+   },
+   "fit": {
+    "damage": 0.2641717540172436,
+    "read_gb_per_token": 4.0260715467005905,
+    "stored_gb": 250.04298240000006
+   },
+   "held_out": {
+    "new_domains": {
+     "damage": 0.3358726899615644,
+     "read_gb_per_token": 3.982240407272727,
+     "stored_gb": 250.04298240000006,
+     "miss_gb_per_token": 1.3393523781818182
+    },
+    "same_domain": {
+     "damage": 0.2500347258567549,
+     "read_gb_per_token": 4.025052384087066,
+     "stored_gb": 250.04298240000006,
+     "miss_gb_per_token": 0.6806917459126416
+    },
+    "new_domains_decode": {
+     "damage": 0.2976660532865105,
+     "read_gb_per_token": 3.9867448319999994,
+     "stored_gb": 250.04298240000006,
+     "miss_gb_per_token": 1.56384
+    }
+   }
+  },
+  {
+   "plan": "allocated 3.5 bpw",
+   "share": {
+    "native": 0.0964,
+    "3bit": 0.76,
+    "2bit": 0.1436
+   },
+   "fit": {
+    "damage": 0.32308034413925435,
+    "read_gb_per_token": 3.715674307980861,
+    "stored_gb": 232.96868352
+   },
+   "held_out": {
+    "new_domains": {
+     "damage": 0.37868647843556147,
+     "read_gb_per_token": 3.6826381963636363,
+     "stored_gb": 232.96868352,
+     "miss_gb_per_token": 1.1015607272727272
+    },
+    "same_domain": {
+     "damage": 0.3297887878548753,
+     "read_gb_per_token": 3.7503953070536262,
+     "stored_gb": 232.96868352,
+     "miss_gb_per_token": 0.5263303759538924
+    },
+    "new_domains_decode": {
+     "damage": 0.43176502844369213,
+     "read_gb_per_token": 3.707223552,
+     "stored_gb": 232.96868352,
+     "miss_gb_per_token": 1.343513088
+    }
+   }
+  },
+  {
+   "plan": "random    3.5 bpw",
+   "share": {
+    "native": 0.0964,
+    "3bit": 0.76,
+    "2bit": 0.1436
+   },
+   "fit": {
+    "damage": 0.578040336624921,
+    "read_gb_per_token": 3.6393512317874475,
+    "stored_gb": 232.96868352
+   },
+   "held_out": {
+    "new_domains": {
+     "damage": 0.6520816467417627,
+     "read_gb_per_token": 3.6363340799999997,
+     "stored_gb": 232.96868352,
+     "miss_gb_per_token": 1.138335709090909
+    },
+    "same_domain": {
+     "damage": 0.5576885906004435,
+     "read_gb_per_token": 3.6271930413925864,
+     "stored_gb": 232.96868352,
+     "miss_gb_per_token": 0.5384319591820017
+    },
+    "new_domains_decode": {
+     "damage": 0.5682899074748348,
+     "read_gb_per_token": 3.6288967679999997,
+     "stored_gb": 232.96868352,
+     "miss_gb_per_token": 1.360323072
+    }
+   }
+  },
+  {
+   "plan": "frequency 3.5 bpw",
+   "share": {
+    "native": 0.0,
+    "3bit": 1.0,
+    "2bit": 0.0
+   },
+   "fit": {
+    "damage": 0.43588253142889005,
+    "read_gb_per_token": 3.7158911999999997,
+    "stored_gb": 237.81703680000004
+   },
+   "held_out": {
+    "new_domains": {
+     "damage": 0.5058493816089303,
+     "read_gb_per_token": 3.7158911999999997,
+     "stored_gb": 237.81703680000004,
+     "miss_gb_per_token": 1.1825709381818181
+    },
+    "same_domain": {
+     "damage": 0.4057349119258338,
+     "read_gb_per_token": 3.7158911999999997,
+     "stored_gb": 237.81703680000004,
+     "miss_gb_per_token": 0.5660909031988531
+    },
+    "new_domains_decode": {
+     "damage": 0.4312169644375375,
+     "read_gb_per_token": 3.7158911999999997,
+     "stored_gb": 237.81703680000004,
+     "miss_gb_per_token": 1.395007488
+    }
+   }
+  },
+  {
+   "plan": "allocated 3.0 bpw",
+   "share": {
+    "native": 0.0215,
+    "3bit": 0.5468,
+    "2bit": 0.4317
+   },
+   "fit": {
+    "damage": 0.7639532388937053,
+    "read_gb_per_token": 3.1849758600033775,
+    "stored_gb": 209.57847551999998
+   },
+   "held_out": {
+    "new_domains": {
+     "damage": 0.8761654783091313,
+     "read_gb_per_token": 3.1724084945454543,
+     "stored_gb": 209.57847551999998,
+     "miss_gb_per_token": 0.8008525963636364
+    },
+    "same_domain": {
+     "damage": 0.8695651380099647,
+     "read_gb_per_token": 3.1167686817354667,
+     "stored_gb": 209.57847551999998,
+     "miss_gb_per_token": 0.3280429901898716
+    },
+    "new_domains_decode": {
+     "damage": 0.9250086750437418,
+     "read_gb_per_token": 3.178718208,
+     "stored_gb": 209.57847551999998,
+     "miss_gb_per_token": 1.058282496
+    }
+   }
+  },
+  {
+   "plan": "random    3.0 bpw",
+   "share": {
+    "native": 0.0215,
+    "3bit": 0.5468,
+    "2bit": 0.4317
+   },
+   "fit": {
+    "damage": 0.9992308131549207,
+    "read_gb_per_token": 3.2764765740455952,
+    "stored_gb": 209.57847551999998
+   },
+   "held_out": {
+    "new_domains": {
+     "damage": 1.1383480981430694,
+     "read_gb_per_token": 3.3000495709090907,
+     "stored_gb": 209.57847551999998,
+     "miss_gb_per_token": 0.9405613963636363
+    },
+    "same_domain": {
+     "damage": 0.9256252285957571,
+     "read_gb_per_token": 3.2797360852028903,
+     "stored_gb": 209.57847551999998,
+     "miss_gb_per_token": 0.4063087788888563
+    },
+    "new_domains_decode": {
+     "damage": 0.9766916700758017,
+     "read_gb_per_token": 3.298862592,
+     "stored_gb": 209.57847551999998,
+     "miss_gb_per_token": 1.147571712
+    }
+   }
+  },
+  {
+   "plan": "frequency 3.0 bpw",
+   "share": {
+    "native": 0.0,
+    "3bit": 0.3081,
+    "2bit": 0.6919
+   },
+   "fit": {
+    "damage": 1.1591087044781352,
+    "read_gb_per_token": 3.128513552009907,
+    "stored_gb": 190.80658943999998
+   },
+   "held_out": {
+    "new_domains": {
+     "damage": 1.281519539364947,
+     "read_gb_per_token": 3.152751709090909,
+     "stored_gb": 190.80658943999998,
+     "miss_gb_per_token": 0.8427078981818181
+    },
+    "same_domain": {
+     "damage": 1.0385669196085494,
+     "read_gb_per_token": 3.161687529366607,
+     "stored_gb": 190.80658943999998,
+     "miss_gb_per_token": 0.3771409396705772
+    },
+    "new_domains_decode": {
+     "damage": 1.1158563738077656,
+     "read_gb_per_token": 3.109404672,
+     "stored_gb": 190.80658943999998,
+     "miss_gb_per_token": 1.022782464
+    }
+   }
+  }
+ ],
+ "inputs": {
+  "extended-v6-2560.log": "c39f2a0e958f2b13278fd52e8e2db11b1a007ae37310991040e6a33271badb11",
+  "prose-v6-confirm.log": "f451ba4ad30c6942884156af07b94be2cd0805f9011da94ac35068021321c00c",
+  "needle-v6-512-control.log": "20ef0b56fda3d5c324dde3566b804015f499dce443e575ec5a539ad555420b00",
+  "roll-metal-math.log": "0310016b53f7bfdef47b4390c07fc752ac9d5405f57ce98e913ea86655eefe40",
+  "roll-metal-code.log": "f20d53ef204f22756647dfc510580182612184647d394b08c2f260dc7f4a30f6",
+  "roll-metal-json.log": "5c975d3ae8ffc224ecb6d9be6ceed1ec8191876cf464232be1c18d7440c2d3de",
+  "roll-metal-copy.log": "3857595380943d0c2368f2d6a5e18c8d9ff404f7e8ae24e4afa559ea47593b85",
+  "needle-v6-1024-10.log": "faf5b659f141b8b647a8963a99d7416f8fae0ec890d261bd4b80268b17e8d12d",
+  "needle-v5-129-50.log": "d0fb89aee83d30ab715ac4e1a4139e3a18d9434ddafbce6b886c4b6a751f1f94"
+ }
+}
